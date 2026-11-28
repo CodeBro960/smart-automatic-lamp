@@ -16,7 +16,7 @@ An automatic light-sensing lamp indicator built with an **Elegoo Uno R3**, a pho
 
 ## Circuit & Build Photos
 ### Full Setup & Wiring
-![Full Wiring](media/smart-automatic-lamp-wiring.png)
+![Full Wiring](smart-automatic-lamp-wiring.png)
 
 ### Breadboard & Arduino Connections
 ![Breadboard Wiring](media/smart-automatic-lamp-Breadboard-wiring.png)
