@@ -14,6 +14,19 @@ An automatic light-sensing lamp indicator built with an **Elegoo Uno R3**, a pho
 - **Simplified Architecture:** Originally prototyped with a 12V relay/strip path, then streamlined to a direct 5V LED circuit on `Pin 7` for clean, reliable operation.
 - **Solving Optical Feedback:** Early testing showed light from the LED hitting the photoresistor and causing rapid on/off cycling. Widening the turn-off threshold and adding debounce time stabilized switching without requiring a physical light shield.
 
+## Circuit & Build Photos
+### Full Setup & Wiring
+![Full Wiring](media/smart-automatic-lamp-wiring.png)
+
+### Breadboard & Arduino Connections
+![Breadboard Wiring](media/smart-automatic-lamp-Breadboard-wiring.png)
+![Arduino Wiring](media/smart-automatic-lamp-Arduino-wiring.png)
+
+### Components & Side Views
+![Components](media/smart-automatic-lamp-Components.png)
+![Side View 1](media/smart-automatic-lamp-side-view.png)
+![Side View 2](media/smart-automatic-lamp-side-view2.png)
+
 ## Serial Monitor Output
 Prints live `A0` analog values, `Pin 7` digital state, and lamp status (`ON` / `OFF`) at `9600` baud:
 
