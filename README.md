@@ -16,17 +16,15 @@ An automatic light-sensing lamp indicator built with an **Elegoo Uno R3**, a pho
 
 ## Circuit & Build Photos
 ### Full Setup & Wiring
-![Full Wiring](media/smart-automatic-lamp-wiring.png)
+![Full Wiring](media/smart-automatic-lamp-Wiring.png)
 
 ### Breadboard & Arduino Connections
-![Breadboard Wiring](media/smart-automatic-lamp-Breadboard-wiring.png)
+![Breadboard Wiring](media/smart-automatic-lamp-breadboard-wiring.png)
 
 ![Arduino Wiring](media/smart-automatic-lamp-arduino-wiring.png)
 
-### Components & Side Wiring
-![Components](media/smart-automatic-lamp-components.png)
-
-![Side Wiring](media/smart-automatic-lamp-side-wiring.png)
+### Side View
+![Side View Wiring](media/smart-automatic-lamp-sideview-wiring.png)
 
 ## Serial Monitor Output
 Prints live `A0` analog values, `Pin 7` digital state, and lamp status (`ON` / `OFF`) at `9600` baud:
