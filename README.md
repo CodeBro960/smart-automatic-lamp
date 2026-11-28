@@ -9,6 +9,13 @@ An automatic light-sensing lamp indicator built with an **Elegoo Uno R3**, a pho
   - Turns **ON** when `A0` drops to or below `DARK_ON_THRESHOLD` (`300`).
   - Turns **OFF** when `A0` rises to or above `LIGHT_OFF_THRESHOLD` (`600`), creating a wide hysteresis band.
   - Enforces a `300 ms` minimum interval (`DEBOUNCE_MS`) between state changes.
+ 
+## Watch the Video Demo: https://youtube.com/shorts/T2OEzMV7PnI?feature=share
+
+
+
+
+
 
 ## Hardware & Iteration Notes
 - **Simplified Architecture:** Originally prototyped with a 12V relay/strip path, then streamlined to a direct 5V LED circuit on `Pin 7` for clean, reliable operation.
