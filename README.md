@@ -25,7 +25,6 @@ An automatic light-sensing lamp indicator built with an **Elegoo Uno R3**, a pho
 ### Components & Side Views
 ![Components](media/smart-automatic-lamp-Components.png)
 ![Side View 1](media/smart-automatic-lamp-side-view.png)
-![Side View 2](media/smart-automatic-lamp-side-view2.png)
 
 ## Serial Monitor Output
 Prints live `A0` analog values, `Pin 7` digital state, and lamp status (`ON` / `OFF`) at `9600` baud:
